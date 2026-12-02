@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-01T00:58:15+03:00</generation-date>
+  <generation-date>2026-12-02T09:32:52+03:00</generation-date>
   <offer internal-id="100226">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100226?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -79,7 +79,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100258?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -151,7 +151,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100259?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -171,10 +171,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>8699921</value>
+      <value>8784419</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>7829929</final-price>
+        <final-price>7905977</final-price>
       </discount>
     </price>
     <area>
@@ -215,7 +215,7 @@
     <lift>да</lift>
     <parking>да</parking>
     <psk-flat-number>343</psk-flat-number>
-    <psk-flat-status>бронь</psk-flat-status>
+    <psk-flat-status>свободна</psk-flat-status>
   </offer>
   <offer internal-id="100268">
     <type>продажа</type>
@@ -223,7 +223,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100268?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -295,7 +295,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100270?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -367,7 +367,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100271?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -387,10 +387,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>8699921</value>
+      <value>8784419</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>7829929</final-price>
+        <final-price>7905977</final-price>
       </discount>
     </price>
     <area>
@@ -439,7 +439,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100272?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -511,7 +511,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100336?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -583,7 +583,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100409?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -603,10 +603,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>9934430</value>
+      <value>10034685</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>8940987</final-price>
+        <final-price>9031216</final-price>
       </discount>
     </price>
     <area>
@@ -647,7 +647,7 @@
     <lift>да</lift>
     <parking>да</parking>
     <psk-flat-number>533</psk-flat-number>
-    <psk-flat-status>бронь</psk-flat-status>
+    <psk-flat-status>свободна</psk-flat-status>
   </offer>
   <offer internal-id="100416">
     <type>продажа</type>
@@ -655,7 +655,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100416?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -727,7 +727,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100420?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -799,7 +799,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100434?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -871,7 +871,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100439?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -891,10 +891,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10104098</value>
+      <value>10206065</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9093688</final-price>
+        <final-price>9185458</final-price>
       </discount>
     </price>
     <area>
@@ -943,7 +943,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100495?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1015,7 +1015,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100496?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1087,7 +1087,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100513?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1159,7 +1159,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100519?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1179,10 +1179,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10127728</value>
+      <value>10229695</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9114955</final-price>
+        <final-price>9206725</final-price>
       </discount>
     </price>
     <area>
@@ -1231,7 +1231,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100569?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1251,10 +1251,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>9980940</value>
+      <value>10081194</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>8982846</final-price>
+        <final-price>9073075</final-price>
       </discount>
     </price>
     <area>
@@ -1303,7 +1303,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100575?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1375,7 +1375,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100594?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1447,7 +1447,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100606?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1467,10 +1467,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10021045</value>
+      <value>10121607</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9018941</final-price>
+        <final-price>9109446</final-price>
       </discount>
     </price>
     <area>
@@ -1519,7 +1519,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100654?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1588,7 +1588,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100655?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1660,7 +1660,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100656?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1732,7 +1732,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100673?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1804,7 +1804,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100674?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1876,7 +1876,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100724?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1896,10 +1896,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10067741</value>
+      <value>10168302</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9060967</final-price>
+        <final-price>9151472</final-price>
       </discount>
     </price>
     <area>
@@ -1948,7 +1948,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100735?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2020,7 +2020,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100736?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2092,7 +2092,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100754?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2164,7 +2164,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100759?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2184,10 +2184,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10198661</value>
+      <value>10300628</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9178795</final-price>
+        <final-price>9270565</final-price>
       </discount>
     </price>
     <area>
@@ -2236,7 +2236,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100804?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2256,10 +2256,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10091045</value>
+      <value>10191606</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9081940</final-price>
+        <final-price>9172445</final-price>
       </discount>
     </price>
     <area>
@@ -2308,7 +2308,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100815?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2380,7 +2380,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100821?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2400,10 +2400,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>8816015</value>
+      <value>8900513</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>7934413</final-price>
+        <final-price>8010461</final-price>
       </discount>
     </price>
     <area>
@@ -2444,7 +2444,7 @@
     <lift>да</lift>
     <parking>да</parking>
     <psk-flat-number>1045</psk-flat-number>
-    <psk-flat-status>бронь</psk-flat-status>
+    <psk-flat-status>свободна</psk-flat-status>
   </offer>
   <offer internal-id="100831">
     <type>продажа</type>
@@ -2452,7 +2452,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100831?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2472,10 +2472,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>8816015</value>
+      <value>8900513</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>7934413</final-price>
+        <final-price>8010461</final-price>
       </discount>
     </price>
     <area>
@@ -2516,7 +2516,7 @@
     <lift>да</lift>
     <parking>да</parking>
     <psk-flat-number>1055</psk-flat-number>
-    <psk-flat-status>бронь</psk-flat-status>
+    <psk-flat-status>свободна</psk-flat-status>
   </offer>
   <offer internal-id="100834">
     <type>продажа</type>
@@ -2524,7 +2524,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100834?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2596,7 +2596,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100839?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2616,10 +2616,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10222291</value>
+      <value>10324258</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9200062</final-price>
+        <final-price>9291832</final-price>
       </discount>
     </price>
     <area>
@@ -2668,7 +2668,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100846?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2688,10 +2688,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10091045</value>
+      <value>10191606</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9081940</final-price>
+        <final-price>9172445</final-price>
       </discount>
     </price>
     <area>
@@ -2740,7 +2740,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100895?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2812,7 +2812,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100913?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2884,7 +2884,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100914?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2956,7 +2956,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100964?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2976,10 +2976,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10137696</value>
+      <value>10238257</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9123927</final-price>
+        <final-price>9214432</final-price>
       </discount>
     </price>
     <area>
@@ -3028,7 +3028,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100975?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3100,7 +3100,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100993?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3172,7 +3172,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/100994?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3244,7 +3244,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/101050?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3313,7 +3313,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/101055?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3385,7 +3385,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/101073?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3457,7 +3457,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/101074?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3529,7 +3529,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/101079?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3549,10 +3549,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10293269</value>
+      <value>10395235</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9263942</final-price>
+        <final-price>9355712</final-price>
       </discount>
     </price>
     <area>
@@ -3601,7 +3601,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/101124?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3621,10 +3621,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10184304</value>
+      <value>10284865</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9165874</final-price>
+        <final-price>9256379</final-price>
       </discount>
     </price>
     <area>
@@ -3673,7 +3673,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/101135?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3745,7 +3745,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/101159?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3765,10 +3765,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10316943</value>
+      <value>10418909</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9285248</final-price>
+        <final-price>9377018</final-price>
       </discount>
     </price>
     <area>
@@ -3817,7 +3817,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/101166?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=ladozhsky-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3837,10 +3837,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>10184304</value>
+      <value>10284865</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>9165874</final-price>
+        <final-price>9256379</final-price>
       </discount>
     </price>
     <area>

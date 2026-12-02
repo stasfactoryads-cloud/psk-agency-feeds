@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-01T00:58:15+03:00</generation-date>
+  <generation-date>2026-12-02T09:32:52+03:00</generation-date>
   <offer internal-id="336174">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336174?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -82,7 +82,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336175?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -157,7 +157,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336176?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -232,7 +232,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336177?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -307,7 +307,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336178?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -382,7 +382,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336179?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -457,7 +457,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336180?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -478,10 +478,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6617909</value>
+      <value>6682976</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5956118</final-price>
+        <final-price>6014678</final-price>
       </discount>
     </price>
     <area>
@@ -532,7 +532,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336181?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -553,10 +553,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6690902</value>
+      <value>6757036</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>6021812</final-price>
+        <final-price>6081332</final-price>
       </discount>
     </price>
     <area>
@@ -607,7 +607,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336182?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -628,10 +628,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6511697</value>
+      <value>6576764</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5860527</final-price>
+        <final-price>5919087</final-price>
       </discount>
     </price>
     <area>
@@ -682,7 +682,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336183?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -703,10 +703,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6434108</value>
+      <value>6499441</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5790697</final-price>
+        <final-price>5849497</final-price>
       </discount>
     </price>
     <area>
@@ -757,7 +757,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336184?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -778,10 +778,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6434108</value>
+      <value>6499441</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5790697</final-price>
+        <final-price>5849497</final-price>
       </discount>
     </price>
     <area>
@@ -832,7 +832,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336203?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -907,7 +907,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336204?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -982,7 +982,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336208?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1057,7 +1057,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336227?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1132,7 +1132,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336229?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1207,7 +1207,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336230?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1282,7 +1282,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336231?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1357,7 +1357,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336232?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1432,7 +1432,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336233?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1507,7 +1507,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336234?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1582,7 +1582,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336235?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1657,7 +1657,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336236?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1678,10 +1678,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6647842</value>
+      <value>6715620</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5983058</final-price>
+        <final-price>6044058</final-price>
       </discount>
     </price>
     <area>
@@ -1732,7 +1732,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336237?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1753,10 +1753,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6721326</value>
+      <value>6787459</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>6049193</final-price>
+        <final-price>6108713</final-price>
       </discount>
     </price>
     <area>
@@ -1807,7 +1807,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336239?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1828,10 +1828,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6469609</value>
+      <value>6534942</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5822648</final-price>
+        <final-price>5881448</final-price>
       </discount>
     </price>
     <area>
@@ -1882,7 +1882,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336240?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1903,10 +1903,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6469609</value>
+      <value>6534942</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5822648</final-price>
+        <final-price>5881448</final-price>
       </discount>
     </price>
     <area>
@@ -1957,7 +1957,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336243?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1978,10 +1978,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6469609</value>
+      <value>6534942</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5822648</final-price>
+        <final-price>5881448</final-price>
       </discount>
     </price>
     <area>
@@ -2032,7 +2032,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336245?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-17T12:18:56+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2053,10 +2053,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6469609</value>
+      <value>6534942</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5822648</final-price>
+        <final-price>5881448</final-price>
       </discount>
     </price>
     <area>
@@ -2107,7 +2107,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336255?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2182,7 +2182,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336256?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2257,7 +2257,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336257?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2332,7 +2332,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336258?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2407,7 +2407,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336264?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2482,7 +2482,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336273?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2503,10 +2503,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6591800</value>
+      <value>6657477</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5932620</final-price>
+        <final-price>5991730</final-price>
       </discount>
     </price>
     <area>
@@ -2557,7 +2557,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336274?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2578,10 +2578,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6496472</value>
+      <value>6560617</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5846825</final-price>
+        <final-price>5904555</final-price>
       </discount>
     </price>
     <area>
@@ -2632,7 +2632,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336275?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2653,10 +2653,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6524861</value>
+      <value>6590027</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5872375</final-price>
+        <final-price>5931025</final-price>
       </discount>
     </price>
     <area>
@@ -2707,7 +2707,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336279?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2782,7 +2782,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336297?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2857,7 +2857,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336299?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2932,7 +2932,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336301?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2953,10 +2953,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6736538</value>
+      <value>6802671</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>6062884</final-price>
+        <final-price>6122404</final-price>
       </discount>
     </price>
     <area>
@@ -3007,7 +3007,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336305?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3028,10 +3028,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6487358</value>
+      <value>6552692</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5838622</final-price>
+        <final-price>5897422</final-price>
       </discount>
     </price>
     <area>
@@ -3082,7 +3082,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336319?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3157,7 +3157,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336321?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3232,7 +3232,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336328?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3307,7 +3307,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336337?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3328,10 +3328,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6610420</value>
+      <value>6676097</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5949378</final-price>
+        <final-price>6008488</final-price>
       </discount>
     </price>
     <area>
@@ -3382,7 +3382,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336338?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3403,10 +3403,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6511868</value>
+      <value>6576013</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5860682</final-price>
+        <final-price>5918412</final-price>
       </discount>
     </price>
     <area>
@@ -3457,7 +3457,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336343?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3532,7 +3532,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336366?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3553,10 +3553,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6571562</value>
+      <value>6636629</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5914406</final-price>
+        <final-price>5972966</final-price>
       </discount>
     </price>
     <area>
@@ -3607,7 +3607,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336392?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3682,7 +3682,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336403?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3703,10 +3703,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6558977</value>
+      <value>6624143</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5903079</final-price>
+        <final-price>5961729</final-price>
       </discount>
     </price>
     <area>
@@ -3757,7 +3757,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336404?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3778,10 +3778,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6584698</value>
+      <value>6650120</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5926228</final-price>
+        <final-price>5985108</final-price>
       </discount>
     </price>
     <area>
@@ -3832,7 +3832,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336407?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3907,7 +3907,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336408?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3928,10 +3928,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>9139610</value>
+      <value>9184955</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>8225649</final-price>
+        <final-price>8266459</final-price>
       </discount>
     </price>
     <area>
@@ -3982,7 +3982,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336414?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-30T18:32:22+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4057,7 +4057,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336435?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4078,10 +4078,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6517414</value>
+      <value>6582747</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5865673</final-price>
+        <final-price>5924473</final-price>
       </discount>
     </price>
     <area>
@@ -4132,7 +4132,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336440?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4207,7 +4207,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336456?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4282,7 +4282,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336462?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-12-01T00:58:15+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4303,10 +4303,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6667791</value>
+      <value>6733724</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>6001012</final-price>
+        <final-price>6060352</final-price>
       </discount>
     </price>
     <area>
@@ -4357,7 +4357,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336463?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4378,10 +4378,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6693635</value>
+      <value>6759824</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>6024272</final-price>
+        <final-price>6083842</final-price>
       </discount>
     </price>
     <area>
@@ -4432,7 +4432,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336472?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4453,10 +4453,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>9162367</value>
+      <value>9207712</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>8246130</final-price>
+        <final-price>8286940</final-price>
       </discount>
     </price>
     <area>
@@ -4507,7 +4507,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336499?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4528,10 +4528,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6532442</value>
+      <value>6597775</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5879198</final-price>
+        <final-price>5937998</final-price>
       </discount>
     </price>
     <area>
@@ -4582,7 +4582,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336500?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4603,10 +4603,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6532442</value>
+      <value>6597775</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5879198</final-price>
+        <final-price>5937998</final-price>
       </discount>
     </price>
     <area>
@@ -4657,7 +4657,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336501?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4678,10 +4678,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6532442</value>
+      <value>6597775</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5879198</final-price>
+        <final-price>5937998</final-price>
       </discount>
     </price>
     <area>
@@ -4732,7 +4732,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336502?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4753,10 +4753,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6532442</value>
+      <value>6597775</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5879198</final-price>
+        <final-price>5937998</final-price>
       </discount>
     </price>
     <area>
@@ -4807,7 +4807,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336526?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-11-12T20:22:17+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4828,10 +4828,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6683616</value>
+      <value>6749550</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>6015255</final-price>
+        <final-price>6074595</final-price>
       </discount>
     </price>
     <area>
@@ -4882,7 +4882,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336536?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4903,10 +4903,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>9185123</value>
+      <value>9230468</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>8266611</final-price>
+        <final-price>8307421</final-price>
       </discount>
     </price>
     <area>
@@ -4957,7 +4957,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336559?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4978,10 +4978,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6547470</value>
+      <value>6612803</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5892723</final-price>
+        <final-price>5951523</final-price>
       </discount>
     </price>
     <area>
@@ -5032,7 +5032,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336560?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5053,10 +5053,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6547470</value>
+      <value>6612803</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5892723</final-price>
+        <final-price>5951523</final-price>
       </discount>
     </price>
     <area>
@@ -5107,7 +5107,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336561?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5128,10 +5128,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6547470</value>
+      <value>6612803</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5892723</final-price>
+        <final-price>5951523</final-price>
       </discount>
     </price>
     <area>
@@ -5182,7 +5182,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336562?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5203,10 +5203,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6547470</value>
+      <value>6612803</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5892723</final-price>
+        <final-price>5951523</final-price>
       </discount>
     </price>
     <area>
@@ -5257,7 +5257,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336563?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5278,10 +5278,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6547470</value>
+      <value>6612803</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5892723</final-price>
+        <final-price>5951523</final-price>
       </discount>
     </price>
     <area>
@@ -5332,7 +5332,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336564?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5353,10 +5353,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6547470</value>
+      <value>6612803</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5892723</final-price>
+        <final-price>5951523</final-price>
       </discount>
     </price>
     <area>
@@ -5407,7 +5407,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336565?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5428,10 +5428,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6547470</value>
+      <value>6612803</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5892723</final-price>
+        <final-price>5951523</final-price>
       </discount>
     </price>
     <area>
@@ -5482,7 +5482,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336594?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5503,10 +5503,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6573451</value>
+      <value>6640385</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5916106</final-price>
+        <final-price>5976346</final-price>
       </discount>
     </price>
     <area>
@@ -5557,7 +5557,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336595?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5578,10 +5578,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6605900</value>
+      <value>6671066</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5945310</final-price>
+        <final-price>6003960</final-price>
       </discount>
     </price>
     <area>
@@ -5632,7 +5632,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336596?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5653,10 +5653,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6631805</value>
+      <value>6697227</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5968625</final-price>
+        <final-price>6027505</final-price>
       </discount>
     </price>
     <area>
@@ -5707,7 +5707,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336624?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5728,10 +5728,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6562497</value>
+      <value>6627831</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5906248</final-price>
+        <final-price>5965048</final-price>
       </discount>
     </price>
     <area>
@@ -5782,7 +5782,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336625?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5803,10 +5803,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6562497</value>
+      <value>6627831</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5906248</final-price>
+        <final-price>5965048</final-price>
       </discount>
     </price>
     <area>
@@ -5857,7 +5857,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336626?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5878,10 +5878,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6562497</value>
+      <value>6627831</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5906248</final-price>
+        <final-price>5965048</final-price>
       </discount>
     </price>
     <area>
@@ -5932,7 +5932,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336627?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5953,10 +5953,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6562497</value>
+      <value>6627831</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5906248</final-price>
+        <final-price>5965048</final-price>
       </discount>
     </price>
     <area>
@@ -6007,7 +6007,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336628?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6028,10 +6028,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6562497</value>
+      <value>6627831</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5906248</final-price>
+        <final-price>5965048</final-price>
       </discount>
     </price>
     <area>
@@ -6082,7 +6082,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336629?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6103,10 +6103,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6562497</value>
+      <value>6627831</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5906248</final-price>
+        <final-price>5965048</final-price>
       </discount>
     </price>
     <area>
@@ -6157,7 +6157,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336638?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6229,7 +6229,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336659?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6250,10 +6250,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6621541</value>
+      <value>6686708</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5959387</final-price>
+        <final-price>6018037</final-price>
       </discount>
     </price>
     <area>
@@ -6304,7 +6304,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336660?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6325,10 +6325,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6647508</value>
+      <value>6712930</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5982757</final-price>
+        <final-price>6041637</final-price>
       </discount>
     </price>
     <area>
@@ -6379,7 +6379,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336661?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6454,7 +6454,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336663?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6475,10 +6475,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>9230636</value>
+      <value>9275981</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>8307572</final-price>
+        <final-price>8348382</final-price>
       </discount>
     </price>
     <area>
@@ -6529,7 +6529,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336687?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6550,10 +6550,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6577525</value>
+      <value>6642859</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5919773</final-price>
+        <final-price>5978573</final-price>
       </discount>
     </price>
     <area>
@@ -6604,7 +6604,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336688?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6625,10 +6625,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6577525</value>
+      <value>6642859</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5919773</final-price>
+        <final-price>5978573</final-price>
       </discount>
     </price>
     <area>
@@ -6679,7 +6679,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336689?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6700,10 +6700,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6577525</value>
+      <value>6642859</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5919773</final-price>
+        <final-price>5978573</final-price>
       </discount>
     </price>
     <area>
@@ -6754,7 +6754,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336690?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6775,10 +6775,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6577525</value>
+      <value>6642859</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5919773</final-price>
+        <final-price>5978573</final-price>
       </discount>
     </price>
     <area>
@@ -6829,7 +6829,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336691?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6850,10 +6850,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6577525</value>
+      <value>6642859</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5919773</final-price>
+        <final-price>5978573</final-price>
       </discount>
     </price>
     <area>
@@ -6904,7 +6904,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336692?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6925,10 +6925,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6577525</value>
+      <value>6642859</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5919773</final-price>
+        <final-price>5978573</final-price>
       </discount>
     </price>
     <area>
@@ -6979,7 +6979,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336715?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7054,7 +7054,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336732?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7129,7 +7129,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336753?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7150,10 +7150,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6592553</value>
+      <value>6657886</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5933298</final-price>
+        <final-price>5992098</final-price>
       </discount>
     </price>
     <area>
@@ -7204,7 +7204,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336754?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7225,10 +7225,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6592553</value>
+      <value>6657886</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5933298</final-price>
+        <final-price>5992098</final-price>
       </discount>
     </price>
     <area>
@@ -7279,7 +7279,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336764?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-28T18:43:58+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7351,7 +7351,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336782?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7372,10 +7372,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6735975</value>
+      <value>6804508</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>6062377</final-price>
+        <final-price>6124057</final-price>
       </discount>
     </price>
     <area>
@@ -7426,7 +7426,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336784?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7447,10 +7447,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6637281</value>
+      <value>6704215</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5973553</final-price>
+        <final-price>6033793</final-price>
       </discount>
     </price>
     <area>
@@ -7501,7 +7501,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336785?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7522,10 +7522,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6665080</value>
+      <value>6733080</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5998572</final-price>
+        <final-price>6059772</final-price>
       </discount>
     </price>
     <area>
@@ -7576,7 +7576,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336786?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7597,10 +7597,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6691218</value>
+      <value>6759484</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>6022096</final-price>
+        <final-price>6083536</final-price>
       </discount>
     </price>
     <area>
@@ -7651,7 +7651,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336787?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7726,7 +7726,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336799?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-28T18:43:58+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7798,7 +7798,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336812?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7819,10 +7819,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6610303</value>
+      <value>6675636</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5949273</final-price>
+        <final-price>6008073</final-price>
       </discount>
     </price>
     <area>
@@ -7873,7 +7873,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336814?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7894,10 +7894,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6610303</value>
+      <value>6675636</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5949273</final-price>
+        <final-price>6008073</final-price>
       </discount>
     </price>
     <area>
@@ -7948,7 +7948,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336815?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7969,10 +7969,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6610303</value>
+      <value>6675636</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5949273</final-price>
+        <final-price>6008073</final-price>
       </discount>
     </price>
     <area>
@@ -8023,7 +8023,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336816?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8044,10 +8044,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>6610303</value>
+      <value>6675636</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>5949273</final-price>
+        <final-price>6008073</final-price>
       </discount>
     </price>
     <area>
@@ -8098,7 +8098,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336822?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8174,7 +8174,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336855?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8249,7 +8249,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336894?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8324,7 +8324,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336391?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-21T12:26:15+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8399,7 +8399,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/336406?utm_source=advecs&amp;utm_medium=realty_feed&amp;utm_campaign=industrial-avenir</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-01T00:58:15+03:00</last-update-date>
+    <last-update-date>2026-12-02T09:32:52+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
