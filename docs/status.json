@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:09:26+03:00",
+  "generated_at": "2026-12-10T02:53:28+03:00",
   "projects": [
     {
       "key": "optimist",
@@ -14,33 +14,33 @@
         "Бронь": 6
       },
       "prev_statuses": {
-        "Свободно": 186,
-        "Бронь": 5
+        "Свободно": 185,
+        "Бронь": 6
       },
       "prev": {
-        "free": 186,
-        "booked": 5
+        "free": 185,
+        "booked": 6
       }
     },
     {
       "key": "sezony",
       "name": "Сезоны",
       "title": "ЖК «Сезоны»",
-      "lots": 258,
+      "lots": 257,
       "prev_lots": 258,
       "free": 245,
-      "booked": 13,
+      "booked": 12,
       "statuses": {
+        "Свободно": 245,
+        "Бронь": 12
+      },
+      "prev_statuses": {
         "Свободно": 245,
         "Бронь": 13
       },
-      "prev_statuses": {
-        "Свободно": 247,
-        "Бронь": 11
-      },
       "prev": {
-        "free": 247,
-        "booked": 11
+        "free": 245,
+        "booked": 13
       }
     },
     {
@@ -49,19 +49,19 @@
       "title": "ЖК «Акватория»",
       "lots": 167,
       "prev_lots": 167,
-      "free": 154,
-      "booked": 13,
+      "free": 156,
+      "booked": 11,
       "statuses": {
-        "Бронь": 13,
-        "Свободно": 154
-      },
-      "prev_statuses": {
         "Бронь": 11,
         "Свободно": 156
       },
+      "prev_statuses": {
+        "Бронь": 13,
+        "Свободно": 154
+      },
       "prev": {
-        "free": 156,
-        "booked": 11
+        "free": 154,
+        "booked": 13
       }
     },
     {
@@ -70,19 +70,19 @@
       "title": "ЖК «Ассамблея»",
       "lots": 478,
       "prev_lots": 478,
-      "free": 471,
-      "booked": 7,
+      "free": 472,
+      "booked": 6,
       "statuses": {
+        "Свободно": 472,
+        "Бронь": 6
+      },
+      "prev_statuses": {
         "Свободно": 471,
         "Бронь": 7
       },
-      "prev_statuses": {
-        "Свободно": 469,
-        "Бронь": 9
-      },
       "prev": {
-        "free": 469,
-        "booked": 9
+        "free": 471,
+        "booked": 7
       }
     },
     {
@@ -90,41 +90,41 @@
       "name": "Галерная гавань",
       "title": "ЖК «Галерная гавань»",
       "lots": 211,
-      "prev_lots": 212,
-      "free": 194,
-      "booked": 17,
+      "prev_lots": 211,
+      "free": 193,
+      "booked": 18,
       "statuses": {
+        "Свободно": 193,
+        "Бронь": 18
+      },
+      "prev_statuses": {
         "Свободно": 194,
         "Бронь": 17
       },
-      "prev_statuses": {
-        "Свободно": 191,
-        "Бронь": 21
-      },
       "prev": {
-        "free": 191,
-        "booked": 21
+        "free": 194,
+        "booked": 17
       }
     },
     {
       "key": "plus-pulkovsky",
       "name": "PLUS Пулковский",
       "title": "ЖК «PLUS Пулковский»",
-      "lots": 401,
+      "lots": 400,
       "prev_lots": 401,
-      "free": 365,
-      "booked": 36,
+      "free": 369,
+      "booked": 31,
       "statuses": {
+        "Свободно": 369,
+        "Бронь": 31
+      },
+      "prev_statuses": {
         "Бронь": 36,
         "Свободно": 365
       },
-      "prev_statuses": {
-        "Бронь": 34,
-        "Свободно": 367
-      },
       "prev": {
-        "free": 367,
-        "booked": 34
+        "free": 365,
+        "booked": 36
       }
     },
     {
@@ -140,12 +140,12 @@
         "Бронь": 23
       },
       "prev_statuses": {
-        "Свободно": 443,
-        "Бронь": 25
+        "Свободно": 445,
+        "Бронь": 23
       },
       "prev": {
-        "free": 443,
-        "booked": 25
+        "free": 445,
+        "booked": 23
       }
     },
     {
@@ -153,7 +153,7 @@
       "name": "Industrial AVENIR",
       "title": "Апарт-отель «Industrial AVENIR»",
       "lots": 113,
-      "prev_lots": 114,
+      "prev_lots": 113,
       "free": 102,
       "booked": 11,
       "statuses": {
@@ -161,11 +161,11 @@
         "Бронь": 11
       },
       "prev_statuses": {
-        "Свободно": 103,
+        "Свободно": 102,
         "Бронь": 11
       },
       "prev": {
-        "free": 103,
+        "free": 102,
         "booked": 11
       }
     },
@@ -175,11 +175,11 @@
       "title": "Апарт-отель «Ladozhsky AVENIR»",
       "lots": 54,
       "prev_lots": 54,
-      "free": 51,
-      "booked": 3,
+      "free": 52,
+      "booked": 2,
       "statuses": {
-        "Бронь": 3,
-        "Свободно": 51
+        "Бронь": 2,
+        "Свободно": 52
       },
       "prev_statuses": {
         "Бронь": 3,
@@ -196,19 +196,19 @@
       "title": "ЖК «BAKUNINA 33»",
       "lots": 23,
       "prev_lots": 23,
-      "free": 19,
-      "booked": 4,
+      "free": 18,
+      "booked": 5,
       "statuses": {
-        "Свободно": 19,
-        "Бронь": 4
-      },
-      "prev_statuses": {
         "Свободно": 18,
         "Бронь": 5
       },
+      "prev_statuses": {
+        "Свободно": 19,
+        "Бронь": 4
+      },
       "prev": {
-        "free": 18,
-        "booked": 5
+        "free": 19,
+        "booked": 4
       }
     },
     {
@@ -217,19 +217,19 @@
       "title": "ЖК «Северная корона»",
       "lots": 12,
       "prev_lots": 12,
-      "free": 5,
-      "booked": 7,
+      "free": 4,
+      "booked": 8,
       "statuses": {
-        "Бронь": 7,
-        "Свободно": 5
-      },
-      "prev_statuses": {
         "Бронь": 8,
         "Свободно": 4
       },
+      "prev_statuses": {
+        "Бронь": 7,
+        "Свободно": 5
+      },
       "prev": {
-        "free": 4,
-        "booked": 8
+        "free": 5,
+        "booked": 7
       }
     }
   ],
@@ -344,14 +344,14 @@
       "url": "https://feedhub.realty/feed-evel/feeds/trend/sezony.xml",
       "preview": "preview/trend/sezony.html",
       "include_booked": true,
-      "expected": 258,
+      "expected": 257,
       "status": "ok",
-      "offers": 258,
+      "offers": 257,
       "errors": [],
       "warnings": [],
       "tag_statuses": {
         "свободна": 245,
-        "бронь": 13
+        "бронь": 12
       }
     },
     {
@@ -364,14 +364,14 @@
       "url": "https://feedhub.realty/feed-evel/feeds/advecs/sezony.xml",
       "preview": "preview/advecs/sezony.html",
       "include_booked": true,
-      "expected": 258,
+      "expected": 257,
       "status": "ok",
-      "offers": 258,
+      "offers": 257,
       "errors": [],
       "warnings": [],
       "tag_statuses": {
         "свободна": 245,
-        "бронь": 13
+        "бронь": 12
       }
     },
     {
@@ -384,14 +384,14 @@
       "url": "https://feedhub.realty/feed-evel/feeds/peterburgskaya-nedvizhimost/sezony.xml",
       "preview": "preview/peterburgskaya-nedvizhimost/sezony.html",
       "include_booked": true,
-      "expected": 258,
+      "expected": 257,
       "status": "ok",
-      "offers": 258,
+      "offers": 257,
       "errors": [],
       "warnings": [],
       "tag_statuses": {
         "свободна": 245,
-        "бронь": 13
+        "бронь": 12
       }
     },
     {
@@ -404,14 +404,14 @@
       "url": "https://feedhub.realty/feed-evel/feeds/pan/sezony.xml",
       "preview": "preview/pan/sezony.html",
       "include_booked": true,
-      "expected": 258,
+      "expected": 257,
       "status": "ok",
-      "offers": 258,
+      "offers": 257,
       "errors": [],
       "warnings": [],
       "tag_statuses": {
         "свободна": 245,
-        "бронь": 13
+        "бронь": 12
       }
     },
     {
@@ -424,14 +424,14 @@
       "url": "https://feedhub.realty/feed-evel/feeds/n-market/sezony.xml",
       "preview": "preview/n-market/sezony.html",
       "include_booked": true,
-      "expected": 258,
+      "expected": 257,
       "status": "ok",
-      "offers": 258,
+      "offers": 257,
       "errors": [],
       "warnings": [],
       "tag_statuses": {
         "свободна": 245,
-        "бронь": 13
+        "бронь": 12
       }
     },
     {
@@ -450,8 +450,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 154,
-        "бронь": 13
+        "свободна": 156,
+        "бронь": 11
       }
     },
     {
@@ -470,8 +470,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 154,
-        "бронь": 13
+        "свободна": 156,
+        "бронь": 11
       }
     },
     {
@@ -490,8 +490,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 154,
-        "бронь": 13
+        "свободна": 156,
+        "бронь": 11
       }
     },
     {
@@ -510,8 +510,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 154,
-        "бронь": 13
+        "свободна": 156,
+        "бронь": 11
       }
     },
     {
@@ -530,8 +530,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 154,
-        "бронь": 13
+        "свободна": 156,
+        "бронь": 11
       }
     },
     {
@@ -550,8 +550,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 471,
-        "бронь": 7
+        "свободна": 472,
+        "бронь": 6
       }
     },
     {
@@ -570,8 +570,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 471,
-        "бронь": 7
+        "свободна": 472,
+        "бронь": 6
       }
     },
     {
@@ -590,8 +590,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 471,
-        "бронь": 7
+        "свободна": 472,
+        "бронь": 6
       }
     },
     {
@@ -610,8 +610,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 471,
-        "бронь": 7
+        "свободна": 472,
+        "бронь": 6
       }
     },
     {
@@ -630,8 +630,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 471,
-        "бронь": 7
+        "свободна": 472,
+        "бронь": 6
       }
     },
     {
@@ -650,8 +650,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 194,
-        "бронь": 17
+        "свободна": 193,
+        "бронь": 18
       }
     },
     {
@@ -670,8 +670,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 194,
-        "бронь": 17
+        "свободна": 193,
+        "бронь": 18
       }
     },
     {
@@ -690,8 +690,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 194,
-        "бронь": 17
+        "свободна": 193,
+        "бронь": 18
       }
     },
     {
@@ -710,8 +710,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 194,
-        "бронь": 17
+        "свободна": 193,
+        "бронь": 18
       }
     },
     {
@@ -730,8 +730,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 194,
-        "бронь": 17
+        "свободна": 193,
+        "бронь": 18
       }
     },
     {
@@ -744,14 +744,14 @@
       "url": "https://feedhub.realty/feed-evel/feeds/trend/plus-pulkovsky.xml",
       "preview": "preview/trend/plus-pulkovsky.html",
       "include_booked": true,
-      "expected": 401,
+      "expected": 400,
       "status": "ok",
-      "offers": 401,
+      "offers": 400,
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 365,
-        "бронь": 36
+        "свободна": 369,
+        "бронь": 31
       }
     },
     {
@@ -764,14 +764,14 @@
       "url": "https://feedhub.realty/feed-evel/feeds/advecs/plus-pulkovsky.xml",
       "preview": "preview/advecs/plus-pulkovsky.html",
       "include_booked": true,
-      "expected": 401,
+      "expected": 400,
       "status": "ok",
-      "offers": 401,
+      "offers": 400,
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 365,
-        "бронь": 36
+        "свободна": 369,
+        "бронь": 31
       }
     },
     {
@@ -784,14 +784,14 @@
       "url": "https://feedhub.realty/feed-evel/feeds/peterburgskaya-nedvizhimost/plus-pulkovsky.xml",
       "preview": "preview/peterburgskaya-nedvizhimost/plus-pulkovsky.html",
       "include_booked": true,
-      "expected": 401,
+      "expected": 400,
       "status": "ok",
-      "offers": 401,
+      "offers": 400,
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 365,
-        "бронь": 36
+        "свободна": 369,
+        "бронь": 31
       }
     },
     {
@@ -804,14 +804,14 @@
       "url": "https://feedhub.realty/feed-evel/feeds/pan/plus-pulkovsky.xml",
       "preview": "preview/pan/plus-pulkovsky.html",
       "include_booked": true,
-      "expected": 401,
+      "expected": 400,
       "status": "ok",
-      "offers": 401,
+      "offers": 400,
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 365,
-        "бронь": 36
+        "свободна": 369,
+        "бронь": 31
       }
     },
     {
@@ -824,14 +824,14 @@
       "url": "https://feedhub.realty/feed-evel/feeds/n-market/plus-pulkovsky.xml",
       "preview": "preview/n-market/plus-pulkovsky.html",
       "include_booked": true,
-      "expected": 401,
+      "expected": 400,
       "status": "ok",
-      "offers": 401,
+      "offers": 400,
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 365,
-        "бронь": 36
+        "свободна": 369,
+        "бронь": 31
       }
     },
     {
@@ -1050,8 +1050,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 51,
-        "бронь": 3
+        "свободна": 52,
+        "бронь": 2
       }
     },
     {
@@ -1070,8 +1070,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 51,
-        "бронь": 3
+        "свободна": 52,
+        "бронь": 2
       }
     },
     {
@@ -1090,8 +1090,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 51,
-        "бронь": 3
+        "свободна": 52,
+        "бронь": 2
       }
     },
     {
@@ -1110,8 +1110,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 51,
-        "бронь": 3
+        "свободна": 52,
+        "бронь": 2
       }
     },
     {
@@ -1130,8 +1130,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 51,
-        "бронь": 3
+        "свободна": 52,
+        "бронь": 2
       }
     },
     {
@@ -1150,8 +1150,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 19,
-        "бронь": 4
+        "свободна": 18,
+        "бронь": 5
       }
     },
     {
@@ -1170,8 +1170,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 19,
-        "бронь": 4
+        "свободна": 18,
+        "бронь": 5
       }
     },
     {
@@ -1190,8 +1190,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 19,
-        "бронь": 4
+        "свободна": 18,
+        "бронь": 5
       }
     },
     {
@@ -1210,8 +1210,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 19,
-        "бронь": 4
+        "свободна": 18,
+        "бронь": 5
       }
     },
     {
@@ -1230,8 +1230,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "свободна": 19,
-        "бронь": 4
+        "свободна": 18,
+        "бронь": 5
       }
     },
     {
@@ -1250,8 +1250,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "бронь": 7,
-        "свободна": 5
+        "бронь": 8,
+        "свободна": 4
       }
     },
     {
@@ -1270,8 +1270,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "бронь": 7,
-        "свободна": 5
+        "бронь": 8,
+        "свободна": 4
       }
     },
     {
@@ -1290,8 +1290,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "бронь": 7,
-        "свободна": 5
+        "бронь": 8,
+        "свободна": 4
       }
     },
     {
@@ -1310,8 +1310,8 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "бронь": 7,
-        "свободна": 5
+        "бронь": 8,
+        "свободна": 4
       }
     },
     {
@@ -1330,27 +1330,27 @@
       "errors": [],
       "warnings": [],
       "tag_statuses": {
-        "бронь": 7,
-        "свободна": 5
+        "бронь": 8,
+        "свободна": 4
       }
     }
   ],
   "audit": {
-    "checked_at": "2026-12-09T00:10:13+03:00",
+    "checked_at": "2026-12-10T02:54:13+03:00",
     "status": "ok",
     "checks": [
       "Правила Яндекс Недвижимости: проверено фидов 55",
       "Планировки JPG на месте",
       "Внешние картинки доступны: 66 из 66",
-      "Набор лотов совпадает с API: Оптимист 191, Сезоны 258, Акватория 167, Ассамблея 478, Галерная гавань 211, PLUS Пулковский 401, РЕСПЕКТ 468, Industrial AVENIR 113, Ladozhsky AVENIR 54, BAKUNINA 33 23, Северная корона 12",
-      "Статусы лотов в фидах совпадают с сайтом: свободно 2236, бронь 140",
+      "Набор лотов совпадает с API: Оптимист 191, Сезоны 257, Акватория 167, Ассамблея 478, Галерная гавань 211, PLUS Пулковский 400, РЕСПЕКТ 468, Industrial AVENIR 113, Ladozhsky AVENIR 54, BAKUNINA 33 23, Северная корона 12",
+      "Статусы лотов в фидах совпадают с сайтом: свободно 2241, бронь 133",
       "У каждого лота есть номер квартиры (psk-flat-number) и статус (psk-flat-status)",
       "Фиды свежие"
     ],
     "errors": [],
     "warnings": [
-      "ЖК «Галерная гавань»: число лотов изменилось, было 212, стало 211",
-      "Апарт-отель «Industrial AVENIR»: число лотов изменилось, было 114, стало 113"
+      "ЖК «Сезоны»: число лотов изменилось, было 258, стало 257",
+      "ЖК «PLUS Пулковский»: число лотов изменилось, было 401, стало 400"
     ]
   }
 }
