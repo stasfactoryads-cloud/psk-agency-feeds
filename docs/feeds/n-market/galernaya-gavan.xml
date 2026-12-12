@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-11T05:20:10+03:00</generation-date>
+  <generation-date>2026-12-12T05:09:39+03:00</generation-date>
   <offer internal-id="401792">
     <type>продажа</type>
     <property-type>жилая</property-type>
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401792?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -32,10 +32,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>17317145</value>
+      <value>17317141</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>14719573</final-price>
+        <final-price>14719569</final-price>
       </discount>
     </price>
     <area>
@@ -89,7 +89,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401797?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -114,10 +114,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>17475046</value>
+      <value>17475033</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>14853789</final-price>
+        <final-price>14853778</final-price>
       </discount>
     </price>
     <area>
@@ -171,7 +171,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401802?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -196,10 +196,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>17509708</value>
+      <value>17509721</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>14883251</final-price>
+        <final-price>14883263</final-price>
       </discount>
     </price>
     <area>
@@ -253,7 +253,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401807?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -278,10 +278,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>17544369</value>
+      <value>17544373</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>14912713</final-price>
+        <final-price>14912717</final-price>
       </discount>
     </price>
     <area>
@@ -335,7 +335,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401845?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -360,10 +360,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22090387</value>
+      <value>22090405</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18776829</final-price>
+        <final-price>18776844</final-price>
       </discount>
     </price>
     <area>
@@ -417,7 +417,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401846?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -442,10 +442,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23216428</value>
+      <value>23216448</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19733963</final-price>
+        <final-price>19733980</final-price>
       </discount>
     </price>
     <area>
@@ -499,7 +499,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401850?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -524,10 +524,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22986559</value>
+      <value>22986540</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19538575</final-price>
+        <final-price>19538559</final-price>
       </discount>
     </price>
     <area>
@@ -581,7 +581,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401852?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -606,10 +606,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22290187</value>
+      <value>22290205</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18946659</final-price>
+        <final-price>18946674</final-price>
       </discount>
     </price>
     <area>
@@ -663,7 +663,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401853?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -688,10 +688,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23443678</value>
+      <value>23443698</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19927126</final-price>
+        <final-price>19927143</final-price>
       </discount>
     </price>
     <area>
@@ -745,7 +745,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401857?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -770,10 +770,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23205609</value>
+      <value>23205590</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19724767</final-price>
+        <final-price>19724751</final-price>
       </discount>
     </price>
     <area>
@@ -827,7 +827,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401860?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -852,10 +852,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23494809</value>
+      <value>23494816</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19970587</final-price>
+        <final-price>19970593</final-price>
       </discount>
     </price>
     <area>
@@ -909,7 +909,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401864?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -934,10 +934,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23254895</value>
+      <value>23254914</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19766661</final-price>
+        <final-price>19766677</final-price>
       </discount>
     </price>
     <area>
@@ -991,7 +991,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401867?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1016,10 +1016,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23545940</value>
+      <value>23545933</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>20014049</final-price>
+        <final-price>20014043</final-price>
       </discount>
     </price>
     <area>
@@ -1073,7 +1073,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401871?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1098,10 +1098,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23298705</value>
+      <value>23298724</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19803899</final-price>
+        <final-price>19803916</final-price>
       </discount>
     </price>
     <area>
@@ -1155,7 +1155,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401880?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1180,10 +1180,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22465012</value>
+      <value>22464994</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19095260</final-price>
+        <final-price>19095245</final-price>
       </discount>
     </price>
     <area>
@@ -1237,7 +1237,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401887?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1262,10 +1262,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22509967</value>
+      <value>22509985</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19133472</final-price>
+        <final-price>19133487</final-price>
       </discount>
     </price>
     <area>
@@ -1319,7 +1319,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401888?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1344,10 +1344,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23699334</value>
+      <value>23699341</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>20144434</final-price>
+        <final-price>20144439</final-price>
       </discount>
     </price>
     <area>
@@ -1401,7 +1401,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401892?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1426,10 +1426,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23452040</value>
+      <value>23452059</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19934234</final-price>
+        <final-price>19934250</final-price>
       </discount>
     </price>
     <area>
@@ -1483,7 +1483,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401894?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1508,10 +1508,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22554922</value>
+      <value>22554928</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19171684</final-price>
+        <final-price>19171689</final-price>
       </discount>
     </price>
     <area>
@@ -1565,7 +1565,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401895?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1590,10 +1590,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23750465</value>
+      <value>23750458</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>20187895</final-price>
+        <final-price>20187890</final-price>
       </discount>
     </price>
     <area>
@@ -1647,7 +1647,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401902?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1672,10 +1672,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23801596</value>
+      <value>23801576</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>20231357</final-price>
+        <final-price>20231340</final-price>
       </discount>
     </price>
     <area>
@@ -1729,7 +1729,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401908?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1754,10 +1754,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22644832</value>
+      <value>22644814</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19248107</final-price>
+        <final-price>19248092</final-price>
       </discount>
     </price>
     <area>
@@ -1811,7 +1811,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401796?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1836,10 +1836,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>35651458</value>
+      <value>35651469</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30303739</final-price>
+        <final-price>30303748</final-price>
       </discount>
     </price>
     <area>
@@ -1893,7 +1893,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401847?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -1918,10 +1918,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31086900</value>
+      <value>31395201</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26423865</final-price>
+        <final-price>26685921</final-price>
       </discount>
     </price>
     <area>
@@ -1975,7 +1975,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401848?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2000,10 +2000,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>50135980</value>
+      <value>50136023</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>42615583</final-price>
+        <final-price>42615619</final-price>
       </discount>
     </price>
     <area>
@@ -2057,7 +2057,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401849?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2082,10 +2082,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>30618959</value>
+      <value>30926761</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26026115</final-price>
+        <final-price>26287747</final-price>
       </discount>
     </price>
     <area>
@@ -2139,7 +2139,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401851?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2164,10 +2164,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>27900559</value>
+      <value>27900586</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>23715475</final-price>
+        <final-price>23715498</final-price>
       </discount>
     </price>
     <area>
@@ -2221,7 +2221,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401918?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2246,10 +2246,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>35962970</value>
+      <value>36140195</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30568525</final-price>
+        <final-price>30719166</final-price>
       </discount>
     </price>
     <area>
@@ -2303,7 +2303,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401919?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2328,10 +2328,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>35814089</value>
+      <value>36168512</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30441975</final-price>
+        <final-price>30743235</final-price>
       </discount>
     </price>
     <area>
@@ -2385,7 +2385,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401921?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2410,10 +2410,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28592390</value>
+      <value>28875911</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24303532</final-price>
+        <final-price>24544524</final-price>
       </discount>
     </price>
     <area>
@@ -2467,7 +2467,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401922?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2492,10 +2492,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29107438</value>
+      <value>29107447</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24741322</final-price>
+        <final-price>24741330</final-price>
       </discount>
     </price>
     <area>
@@ -2549,7 +2549,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401801?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2574,10 +2574,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36032808</value>
+      <value>36032819</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30627886</final-price>
+        <final-price>30627896</final-price>
       </discount>
     </price>
     <area>
@@ -2631,7 +2631,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401854?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2656,10 +2656,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31742100</value>
+      <value>32057743</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26980785</final-price>
+        <final-price>27249081</final-price>
       </discount>
     </price>
     <area>
@@ -2713,7 +2713,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401855?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2738,10 +2738,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>51178838</value>
+      <value>51178823</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>43502012</final-price>
+        <final-price>43502000</final-price>
       </discount>
     </price>
     <area>
@@ -2795,7 +2795,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401858?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2820,10 +2820,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28209853</value>
+      <value>28209862</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>23978375</final-price>
+        <final-price>23978382</final-price>
       </discount>
     </price>
     <area>
@@ -2877,7 +2877,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401923?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2902,10 +2902,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36369331</value>
+      <value>36546533</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30913932</final-price>
+        <final-price>31064553</final-price>
       </discount>
     </price>
     <area>
@@ -2959,7 +2959,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401924?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -2984,10 +2984,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36541583</value>
+      <value>36904041</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>31060345</final-price>
+        <final-price>31368434</final-price>
       </discount>
     </price>
     <area>
@@ -3041,7 +3041,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401926?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3066,10 +3066,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28901171</value>
+      <value>29191762</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24565996</final-price>
+        <final-price>24812998</final-price>
       </discount>
     </price>
     <area>
@@ -3123,7 +3123,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401927?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3148,10 +3148,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29421138</value>
+      <value>29421147</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25007967</final-price>
+        <final-price>25007975</final-price>
       </discount>
     </price>
     <area>
@@ -3205,7 +3205,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401806?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3230,10 +3230,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36118611</value>
+      <value>36118600</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30700820</final-price>
+        <final-price>30700810</final-price>
       </discount>
     </price>
     <area>
@@ -3287,7 +3287,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401862?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3366,7 +3366,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401863?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3391,10 +3391,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31676228</value>
+      <value>31991207</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26924793</final-price>
+        <final-price>27192526</final-price>
       </discount>
     </price>
     <area>
@@ -3448,7 +3448,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401928?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3473,10 +3473,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36458533</value>
+      <value>36645132</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30989753</final-price>
+        <final-price>31148362</final-price>
       </discount>
     </price>
     <area>
@@ -3530,7 +3530,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401931?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3555,10 +3555,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28968953</value>
+      <value>29259597</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24623610</final-price>
+        <final-price>24870657</final-price>
       </discount>
     </price>
     <area>
@@ -3604,7 +3604,7 @@
     <lift>да</lift>
     <parking>да</parking>
     <psk-flat-number>369</psk-flat-number>
-    <psk-flat-status>бронь</psk-flat-status>
+    <psk-flat-status>свободна</psk-flat-status>
   </offer>
   <offer internal-id="401932">
     <type>продажа</type>
@@ -3612,7 +3612,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401932?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3637,10 +3637,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29491721</value>
+      <value>29491712</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25067963</final-price>
+        <final-price>25067955</final-price>
       </discount>
     </price>
     <area>
@@ -3694,7 +3694,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401868?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3719,10 +3719,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>33458100</value>
+      <value>33795766</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>28439385</final-price>
+        <final-price>28726401</final-price>
       </discount>
     </price>
     <area>
@@ -3776,7 +3776,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401869?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3801,10 +3801,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>54368041</value>
+      <value>54368056</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>46212835</final-price>
+        <final-price>46212847</final-price>
       </discount>
     </price>
     <area>
@@ -3858,7 +3858,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401872?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3883,10 +3883,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28345640</value>
+      <value>28345614</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24093794</final-price>
+        <final-price>24093771</final-price>
       </discount>
     </price>
     <area>
@@ -3940,7 +3940,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401933?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -3965,10 +3965,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>37647883</value>
+      <value>37834482</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32000700</final-price>
+        <final-price>32159310</final-price>
       </discount>
     </price>
     <area>
@@ -4022,7 +4022,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401937?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4047,10 +4047,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29562303</value>
+      <value>29562276</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25127958</final-price>
+        <final-price>25127934</final-price>
       </discount>
     </price>
     <area>
@@ -4104,7 +4104,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401943?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4129,10 +4129,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38183090</value>
+      <value>38369643</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32455627</final-price>
+        <final-price>32614197</final-price>
       </discount>
     </price>
     <area>
@@ -4186,7 +4186,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401946?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4211,10 +4211,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29511203</value>
+      <value>29808935</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25084522</final-price>
+        <final-price>25337595</final-price>
       </discount>
     </price>
     <area>
@@ -4268,7 +4268,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401890?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4293,10 +4293,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>57739139</value>
+      <value>57739096</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>49078268</final-price>
+        <final-price>49078232</final-price>
       </discount>
     </price>
     <area>
@@ -4350,7 +4350,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401948?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4375,10 +4375,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38629096</value>
+      <value>38824954</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32834732</final-price>
+        <final-price>33001211</final-price>
       </discount>
     </price>
     <area>
@@ -4432,7 +4432,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401949?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4457,10 +4457,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>41907919</value>
+      <value>42326784</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>35621731</final-price>
+        <final-price>35977766</final-price>
       </discount>
     </price>
     <area>
@@ -4506,7 +4506,7 @@
     <lift>да</lift>
     <parking>да</parking>
     <psk-flat-number>387</psk-flat-number>
-    <psk-flat-status>свободна</psk-flat-status>
+    <psk-flat-status>бронь</psk-flat-status>
   </offer>
   <offer internal-id="401951">
     <type>продажа</type>
@@ -4514,7 +4514,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401951?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4539,10 +4539,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29578984</value>
+      <value>29876699</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25142136</final-price>
+        <final-price>25395194</final-price>
       </discount>
     </price>
     <area>
@@ -4588,7 +4588,7 @@
     <lift>да</lift>
     <parking>да</parking>
     <psk-flat-number>389</psk-flat-number>
-    <psk-flat-status>бронь</psk-flat-status>
+    <psk-flat-status>свободна</psk-flat-status>
   </offer>
   <offer internal-id="401952">
     <type>продажа</type>
@@ -4596,7 +4596,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401952?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4621,10 +4621,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29766208</value>
+      <value>29766217</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25301277</final-price>
+        <final-price>25301285</final-price>
       </discount>
     </price>
     <area>
@@ -4678,7 +4678,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401900?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4703,10 +4703,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28617215</value>
+      <value>28617189</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24324633</final-price>
+        <final-price>24324610</final-price>
       </discount>
     </price>
     <area>
@@ -4760,7 +4760,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401903?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-11-26T21:49:43+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4785,10 +4785,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38387700</value>
+      <value>38769413</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32629545</final-price>
+        <final-price>32954001</final-price>
       </discount>
     </price>
     <area>
@@ -4842,7 +4842,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401904?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4867,10 +4867,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>61013226</value>
+      <value>61013241</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>51861242</final-price>
+        <final-price>51861254</final-price>
       </discount>
     </price>
     <area>
@@ -4924,7 +4924,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401963?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -4949,10 +4949,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>39967115</value>
+      <value>40162996</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>33972048</final-price>
+        <final-price>34138547</final-price>
       </discount>
     </price>
     <area>
@@ -5006,7 +5006,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401964?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5031,10 +5031,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>44954834</value>
+      <value>45405920</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>38211609</final-price>
+        <final-price>38595032</final-price>
       </discount>
     </price>
     <area>
@@ -5088,7 +5088,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401967?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5113,10 +5113,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29977956</value>
+      <value>29977983</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25481262</final-price>
+        <final-price>25481286</final-price>
       </discount>
     </price>
     <area>
@@ -5170,7 +5170,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401915?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5195,10 +5195,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>71625483</value>
+      <value>71625507</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>60881661</final-price>
+        <final-price>60881681</final-price>
       </discount>
     </price>
     <area>
@@ -5252,7 +5252,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401793?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5277,10 +5277,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36565937</value>
+      <value>36565900</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>31081046</final-price>
+        <final-price>31081015</final-price>
       </discount>
     </price>
     <area>
@@ -5334,7 +5334,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401794?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5359,10 +5359,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36363015</value>
+      <value>36363003</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30908562</final-price>
+        <final-price>30908552</final-price>
       </discount>
     </price>
     <area>
@@ -5416,7 +5416,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401795?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5441,10 +5441,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>45240055</value>
+      <value>45240041</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>38454046</final-price>
+        <final-price>38454035</final-price>
       </discount>
     </price>
     <area>
@@ -5498,7 +5498,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401798?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5523,10 +5523,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36990937</value>
+      <value>36990900</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>31442296</final-price>
+        <final-price>31442265</final-price>
       </discount>
     </price>
     <area>
@@ -5580,7 +5580,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401799?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5605,10 +5605,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36770615</value>
+      <value>36770603</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>31255022</final-price>
+        <final-price>31255012</final-price>
       </discount>
     </price>
     <area>
@@ -5662,7 +5662,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401800?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5687,10 +5687,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>45700485</value>
+      <value>45700445</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>38845412</final-price>
+        <final-price>38845378</final-price>
       </discount>
     </price>
     <area>
@@ -5744,7 +5744,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401803?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5769,10 +5769,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>37086562</value>
+      <value>37086600</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>31523578</final-price>
+        <final-price>31523610</final-price>
       </discount>
     </price>
     <area>
@@ -5826,7 +5826,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401804?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5851,10 +5851,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36862325</value>
+      <value>36862289</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>31332976</final-price>
+        <final-price>31332945</final-price>
       </discount>
     </price>
     <area>
@@ -5908,7 +5908,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401808?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -5933,10 +5933,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>37182187</value>
+      <value>37182200</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>31604859</final-price>
+        <final-price>31604870</final-price>
       </discount>
     </price>
     <area>
@@ -5990,7 +5990,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401818?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6015,10 +6015,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38180937</value>
+      <value>38180900</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32453796</final-price>
+        <final-price>32453765</final-price>
       </discount>
     </price>
     <area>
@@ -6072,7 +6072,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401819?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6097,10 +6097,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38299115</value>
+      <value>38299150</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32554247</final-price>
+        <final-price>32554278</final-price>
       </discount>
     </price>
     <area>
@@ -6154,7 +6154,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401823?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6179,10 +6179,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38648437</value>
+      <value>38648400</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32851171</final-price>
+        <final-price>32851140</final-price>
       </discount>
     </price>
     <area>
@@ -6236,7 +6236,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401824?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6261,10 +6261,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38757665</value>
+      <value>38757676</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32944015</final-price>
+        <final-price>32944025</final-price>
       </discount>
     </price>
     <area>
@@ -6318,7 +6318,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401828?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6343,10 +6343,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>39126562</value>
+      <value>39126600</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>33257578</final-price>
+        <final-price>33257610</final-price>
       </discount>
     </price>
     <area>
@@ -6400,7 +6400,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401829?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6425,10 +6425,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>39206025</value>
+      <value>39206036</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>33325121</final-price>
+        <final-price>33325131</final-price>
       </discount>
     </price>
     <area>
@@ -6482,7 +6482,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401839?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6507,10 +6507,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>63027833</value>
+      <value>63027859</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>53573658</final-price>
+        <final-price>53573680</final-price>
       </discount>
     </price>
     <area>
@@ -6564,7 +6564,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401920?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6589,10 +6589,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>52711358</value>
+      <value>52711373</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>44804654</final-price>
+        <final-price>44804667</final-price>
       </discount>
     </price>
     <area>
@@ -6646,7 +6646,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401925?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6671,10 +6671,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>53220708</value>
+      <value>53220723</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>45237601</final-price>
+        <final-price>45237614</final-price>
       </discount>
     </price>
     <area>
@@ -6728,7 +6728,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401935?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6753,10 +6753,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>55818393</value>
+      <value>55818408</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>47445634</final-price>
+        <final-price>47445646</final-price>
       </discount>
     </price>
     <area>
@@ -6810,7 +6810,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401950?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6835,10 +6835,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>60453478</value>
+      <value>60453493</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>51385456</final-price>
+        <final-price>51385469</final-price>
       </discount>
     </price>
     <area>
@@ -6892,7 +6892,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401955?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6917,10 +6917,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>62159800</value>
+      <value>62159755</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>52835830</final-price>
+        <final-price>52835792</final-price>
       </discount>
     </price>
     <area>
@@ -6974,7 +6974,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401838?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -6999,10 +6999,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>55724696</value>
+      <value>55724742</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>47365991</final-price>
+        <final-price>47366031</final-price>
       </discount>
     </price>
     <area>
@@ -7056,7 +7056,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401968?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7138,7 +7138,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401571?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7163,10 +7163,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>16994490</value>
+      <value>16994486</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>14445317</final-price>
+        <final-price>14445313</final-price>
       </discount>
     </price>
     <area>
@@ -7220,7 +7220,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401578?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7245,10 +7245,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>17027621</value>
+      <value>17027608</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>14473478</final-price>
+        <final-price>14473467</final-price>
       </discount>
     </price>
     <area>
@@ -7302,7 +7302,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401585?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7327,10 +7327,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>17178553</value>
+      <value>17178566</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>14601770</final-price>
+        <final-price>14601781</final-price>
       </discount>
     </price>
     <area>
@@ -7384,7 +7384,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401606?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7409,10 +7409,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>17539315</value>
+      <value>17539311</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>14908418</final-price>
+        <final-price>14908414</final-price>
       </discount>
     </price>
     <area>
@@ -7466,7 +7466,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401613?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7491,10 +7491,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>17704971</value>
+      <value>17704958</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>15049226</final-price>
+        <final-price>15049215</final-price>
       </discount>
     </price>
     <area>
@@ -7548,7 +7548,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401565?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7573,10 +7573,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>19996956</value>
+      <value>19996972</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>16997413</final-price>
+        <final-price>16997427</final-price>
       </discount>
     </price>
     <area>
@@ -7630,7 +7630,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401642?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7655,10 +7655,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23006506</value>
+      <value>23236957</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19555530</final-price>
+        <final-price>19751414</final-price>
       </discount>
     </price>
     <area>
@@ -7712,7 +7712,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401644?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7737,10 +7737,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22014478</value>
+      <value>22014460</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18712306</final-price>
+        <final-price>18712291</final-price>
       </discount>
     </price>
     <area>
@@ -7794,7 +7794,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401695?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7819,10 +7819,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>21715923</value>
+      <value>21715917</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18458534</final-price>
+        <final-price>18458529</final-price>
       </discount>
     </price>
     <area>
@@ -7876,7 +7876,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401697?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7901,10 +7901,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>20090936</value>
+      <value>20090931</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>17077295</final-price>
+        <final-price>17077291</final-price>
       </discount>
     </price>
     <area>
@@ -7958,7 +7958,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401701?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -7983,10 +7983,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23766564</value>
+      <value>24002724</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>20201579</final-price>
+        <final-price>20402315</final-price>
       </discount>
     </price>
     <area>
@@ -8040,7 +8040,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401572?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8065,10 +8065,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>20179306</value>
+      <value>20179322</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>17152410</final-price>
+        <final-price>17152424</final-price>
       </discount>
     </price>
     <area>
@@ -8122,7 +8122,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401575?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8147,10 +8147,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>20794132</value>
+      <value>20794147</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>17675012</final-price>
+        <final-price>17675025</final-price>
       </discount>
     </price>
     <area>
@@ -8204,7 +8204,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401647?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8229,10 +8229,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23224728</value>
+      <value>23455167</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19741019</final-price>
+        <final-price>19936892</final-price>
       </discount>
     </price>
     <area>
@@ -8286,7 +8286,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401649?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8311,10 +8311,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22212028</value>
+      <value>22212010</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18880223</final-price>
+        <final-price>18880209</final-price>
       </discount>
     </price>
     <area>
@@ -8368,7 +8368,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401702?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8393,10 +8393,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>21920573</value>
+      <value>21920567</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18632487</final-price>
+        <final-price>18632482</final-price>
       </discount>
     </price>
     <area>
@@ -8450,7 +8450,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401704?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8475,10 +8475,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>20261036</value>
+      <value>20261031</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>17221880</final-price>
+        <final-price>17221876</final-price>
       </discount>
     </price>
     <area>
@@ -8532,7 +8532,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401708?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8557,10 +8557,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>24005514</value>
+      <value>24247296</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>20404687</final-price>
+        <final-price>20610202</final-price>
       </discount>
     </price>
     <area>
@@ -8614,7 +8614,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401582?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8639,10 +8639,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>20828092</value>
+      <value>20828107</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>17703878</final-price>
+        <final-price>17703891</final-price>
       </discount>
     </price>
     <area>
@@ -8696,7 +8696,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401709?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8721,10 +8721,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>21966619</value>
+      <value>21966601</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18671626</final-price>
+        <final-price>18671611</final-price>
       </discount>
     </price>
     <area>
@@ -8778,7 +8778,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401711?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-11-12T20:22:17+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8857,7 +8857,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401715?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8882,10 +8882,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>24065251</value>
+      <value>24307006</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>20455464</final-price>
+        <final-price>20660955</final-price>
       </discount>
     </price>
     <area>
@@ -8939,7 +8939,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401586?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -8964,10 +8964,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>20471066</value>
+      <value>20471082</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>17400406</final-price>
+        <final-price>17400420</final-price>
       </discount>
     </price>
     <area>
@@ -9021,7 +9021,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401589?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9046,10 +9046,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>21685582</value>
+      <value>21685577</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18432745</final-price>
+        <final-price>18432740</final-price>
       </discount>
     </price>
     <area>
@@ -9103,7 +9103,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401657?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9128,10 +9128,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>25013088</value>
+      <value>25263565</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>21261125</final-price>
+        <final-price>21474030</final-price>
       </discount>
     </price>
     <area>
@@ -9185,7 +9185,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401659?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9210,10 +9210,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22300925</value>
+      <value>22300931</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18955786</final-price>
+        <final-price>18955791</final-price>
       </discount>
     </price>
     <area>
@@ -9267,7 +9267,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401716?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9292,10 +9292,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22012665</value>
+      <value>22012683</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18710765</final-price>
+        <final-price>18710781</final-price>
       </discount>
     </price>
     <area>
@@ -9349,7 +9349,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401718?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9374,10 +9374,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>21158313</value>
+      <value>21158318</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>17984566</final-price>
+        <final-price>17984570</final-price>
       </discount>
     </price>
     <area>
@@ -9431,7 +9431,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401722?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9456,10 +9456,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>24113041</value>
+      <value>24354796</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>20496085</final-price>
+        <final-price>20701576</final-price>
       </discount>
     </price>
     <area>
@@ -9513,7 +9513,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401730?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9538,10 +9538,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22099641</value>
+      <value>22099647</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18784695</final-price>
+        <final-price>18784700</final-price>
       </discount>
     </price>
     <area>
@@ -9595,7 +9595,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401732?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9620,10 +9620,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>21383696</value>
+      <value>21383691</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18176141</final-price>
+        <final-price>18176137</final-price>
       </discount>
     </price>
     <area>
@@ -9677,7 +9677,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401736?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9702,10 +9702,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>24220569</value>
+      <value>24462351</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>20587483</final-price>
+        <final-price>20792998</final-price>
       </discount>
     </price>
     <area>
@@ -9759,7 +9759,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401607?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9784,10 +9784,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>20917824</value>
+      <value>20917819</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>17780150</final-price>
+        <final-price>17780146</final-price>
       </discount>
     </price>
     <area>
@@ -9841,7 +9841,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401610?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9866,10 +9866,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22101592</value>
+      <value>22101607</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18786353</final-price>
+        <final-price>18786366</final-price>
       </discount>
     </price>
     <area>
@@ -9923,7 +9923,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401672?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -9948,10 +9948,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>25540016</value>
+      <value>25795515</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>21709013</final-price>
+        <final-price>21926187</final-price>
       </discount>
     </price>
     <area>
@@ -10005,7 +10005,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401674?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10030,10 +10030,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22434271</value>
+      <value>22434289</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19069131</final-price>
+        <final-price>19069145</final-price>
       </discount>
     </price>
     <area>
@@ -10087,7 +10087,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401737?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10112,10 +10112,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22145688</value>
+      <value>22145682</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18823834</final-price>
+        <final-price>18823829</final-price>
       </discount>
     </price>
     <area>
@@ -10169,7 +10169,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401739?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10194,10 +10194,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>21575058</value>
+      <value>21575043</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18338799</final-price>
+        <final-price>18338787</final-price>
       </discount>
     </price>
     <area>
@@ -10251,7 +10251,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401614?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10276,10 +10276,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>21118409</value>
+      <value>21118404</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>17950647</final-price>
+        <final-price>17950643</final-price>
       </discount>
     </price>
     <area>
@@ -10333,7 +10333,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401679?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10358,10 +10358,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22478720</value>
+      <value>22478726</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19106912</final-price>
+        <final-price>19106917</final-price>
       </discount>
     </price>
     <area>
@@ -10415,7 +10415,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401744?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10440,10 +10440,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22191734</value>
+      <value>22191716</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18862974</final-price>
+        <final-price>18862958</final-price>
       </discount>
     </price>
     <area>
@@ -10497,7 +10497,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401746?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10522,10 +10522,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>21762168</value>
+      <value>21762153</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18497843</final-price>
+        <final-price>18497830</final-price>
       </discount>
     </price>
     <area>
@@ -10579,7 +10579,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401750?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10604,10 +10604,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>24328096</value>
+      <value>24569851</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>20678882</final-price>
+        <final-price>20884373</final-price>
       </discount>
     </price>
     <area>
@@ -10661,7 +10661,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401758?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10686,10 +10686,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22283826</value>
+      <value>22283832</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18941252</final-price>
+        <final-price>18941257</final-price>
       </discount>
     </price>
     <area>
@@ -10743,7 +10743,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401760?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10768,10 +10768,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>22140641</value>
+      <value>22140656</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>18819545</final-price>
+        <final-price>18819557</final-price>
       </discount>
     </price>
     <area>
@@ -10825,7 +10825,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401563?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10850,10 +10850,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31994484</value>
+      <value>31994473</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27195311</final-price>
+        <final-price>27195302</final-price>
       </discount>
     </price>
     <area>
@@ -10907,7 +10907,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401566?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -10932,10 +10932,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>27610410</value>
+      <value>27889517</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>23468848</final-price>
+        <final-price>23706089</final-price>
       </discount>
     </price>
     <area>
@@ -10989,7 +10989,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401567?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11014,10 +11014,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29154181</value>
+      <value>29154209</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24781054</final-price>
+        <final-price>24781078</final-price>
       </discount>
     </price>
     <area>
@@ -11071,7 +11071,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401569?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11096,10 +11096,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38723306</value>
+      <value>39112211</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32914810</final-price>
+        <final-price>33245379</final-price>
       </discount>
     </price>
     <area>
@@ -11153,7 +11153,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401640?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11178,10 +11178,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29300653</value>
+      <value>29300643</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24905555</final-price>
+        <final-price>24905547</final-price>
       </discount>
     </price>
     <area>
@@ -11235,7 +11235,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401641?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11260,10 +11260,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28628079</value>
+      <value>28628106</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24333867</final-price>
+        <final-price>24333890</final-price>
       </discount>
     </price>
     <area>
@@ -11317,7 +11317,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401698?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11342,10 +11342,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29205256</value>
+      <value>29205284</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24824467</final-price>
+        <final-price>24824491</final-price>
       </discount>
     </price>
     <area>
@@ -11399,7 +11399,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401570?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11424,10 +11424,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>32358834</value>
+      <value>32358823</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27505009</final-price>
+        <final-price>27505000</final-price>
       </discount>
     </price>
     <area>
@@ -11481,7 +11481,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401574?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11506,10 +11506,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29468131</value>
+      <value>29468159</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25047912</final-price>
+        <final-price>25047935</final-price>
       </discount>
     </price>
     <area>
@@ -11563,7 +11563,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401576?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11588,10 +11588,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>39170006</value>
+      <value>39558911</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>33294505</final-price>
+        <final-price>33625074</final-price>
       </discount>
     </price>
     <area>
@@ -11645,7 +11645,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401646?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11670,10 +11670,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28937029</value>
+      <value>28937056</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24596474</final-price>
+        <final-price>24596498</final-price>
       </discount>
     </price>
     <area>
@@ -11727,7 +11727,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401705?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11752,10 +11752,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29519756</value>
+      <value>29519784</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25091792</final-price>
+        <final-price>25091816</final-price>
       </discount>
     </price>
     <area>
@@ -11809,7 +11809,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401577?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11834,10 +11834,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>32440813</value>
+      <value>32440780</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27574691</final-price>
+        <final-price>27574663</final-price>
       </discount>
     </price>
     <area>
@@ -11891,7 +11891,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401583?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11916,10 +11916,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>39270513</value>
+      <value>39659392</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>33379936</final-price>
+        <final-price>33710483</final-price>
       </discount>
     </price>
     <area>
@@ -11973,7 +11973,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401650?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -11998,10 +11998,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29703965</value>
+      <value>29703994</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25248370</final-price>
+        <final-price>25248394</final-price>
       </discount>
     </price>
     <area>
@@ -12055,7 +12055,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401712?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12080,10 +12080,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29590518</value>
+      <value>29590528</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25151940</final-price>
+        <final-price>25151948</final-price>
       </discount>
     </price>
     <area>
@@ -12137,7 +12137,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401584?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12162,10 +12162,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>32522791</value>
+      <value>32522824</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27644373</final-price>
+        <final-price>27644400</final-price>
       </discount>
     </price>
     <area>
@@ -12219,7 +12219,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401588?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12244,10 +12244,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31037881</value>
+      <value>31037909</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26382199</final-price>
+        <final-price>26382223</final-price>
       </discount>
     </price>
     <area>
@@ -12301,7 +12301,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401590?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12326,10 +12326,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>40353761</value>
+      <value>40753124</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>34300697</final-price>
+        <final-price>34640155</final-price>
       </discount>
     </price>
     <area>
@@ -12383,7 +12383,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401656?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12408,10 +12408,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>30335028</value>
+      <value>30335037</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25784773</final-price>
+        <final-price>25784781</final-price>
       </discount>
     </price>
     <area>
@@ -12465,7 +12465,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401719?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12490,10 +12490,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31092256</value>
+      <value>31092284</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26428417</final-price>
+        <final-price>26428441</final-price>
       </discount>
     </price>
     <area>
@@ -12547,7 +12547,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401598?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12572,10 +12572,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>32677640</value>
+      <value>32677651</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27775994</final-price>
+        <final-price>27776003</final-price>
       </discount>
     </price>
     <area>
@@ -12629,7 +12629,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401602?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12654,10 +12654,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31453865</value>
+      <value>31453874</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26735785</final-price>
+        <final-price>26735793</final-price>
       </discount>
     </price>
     <area>
@@ -12711,7 +12711,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401665?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12736,10 +12736,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>30930035</value>
+      <value>30930064</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26290530</final-price>
+        <final-price>26290554</final-price>
       </discount>
     </price>
     <area>
@@ -12793,7 +12793,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401666?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12818,10 +12818,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>30744386</value>
+      <value>30744377</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26132728</final-price>
+        <final-price>26132721</final-price>
       </discount>
     </price>
     <area>
@@ -12875,7 +12875,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401733?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12900,10 +12900,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31508968</value>
+      <value>31508978</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26782623</final-price>
+        <final-price>26782631</final-price>
       </discount>
     </price>
     <area>
@@ -12957,7 +12957,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401605?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -12982,10 +12982,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>32759619</value>
+      <value>32759608</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27845676</final-price>
+        <final-price>27845667</final-price>
       </discount>
     </price>
     <area>
@@ -13039,7 +13039,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401608?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13064,10 +13064,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28998850</value>
+      <value>29290676</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24649022</final-price>
+        <final-price>24897074</final-price>
       </discount>
     </price>
     <area>
@@ -13121,7 +13121,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401609?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13146,10 +13146,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31807059</value>
+      <value>31807050</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27036000</final-price>
+        <final-price>27035992</final-price>
       </discount>
     </price>
     <area>
@@ -13203,7 +13203,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401671?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13228,10 +13228,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31091955</value>
+      <value>31091928</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26428162</final-price>
+        <final-price>26428139</final-price>
       </discount>
     </price>
     <area>
@@ -13285,7 +13285,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401740?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13310,10 +13310,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31862781</value>
+      <value>31862772</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27083364</final-price>
+        <final-price>27083356</final-price>
       </discount>
     </price>
     <area>
@@ -13367,7 +13367,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401615?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13392,10 +13392,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29302150</value>
+      <value>29593960</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24906827</final-price>
+        <final-price>25154866</final-price>
       </discount>
     </price>
     <area>
@@ -13449,7 +13449,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401616?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13474,10 +13474,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>32152404</value>
+      <value>32152395</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27329543</final-price>
+        <final-price>27329535</final-price>
       </discount>
     </price>
     <area>
@@ -13531,7 +13531,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401675?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13556,10 +13556,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31655998</value>
+      <value>31655988</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26907598</final-price>
+        <final-price>26907590</final-price>
       </discount>
     </price>
     <area>
@@ -13613,7 +13613,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401676?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13638,10 +13638,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>31431800</value>
+      <value>31431773</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>26717030</final-price>
+        <final-price>26717007</final-price>
       </discount>
     </price>
     <area>
@@ -13695,7 +13695,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401747?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13720,10 +13720,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>32208731</value>
+      <value>32208722</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27377421</final-price>
+        <final-price>27377413</final-price>
       </discount>
     </price>
     <area>
@@ -13777,7 +13777,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401626?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13802,10 +13802,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>33005555</value>
+      <value>33005566</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>28054722</final-price>
+        <final-price>28054731</final-price>
       </discount>
     </price>
     <area>
@@ -13859,7 +13859,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401632?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13884,10 +13884,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>42966956</value>
+      <value>43397903</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>36521912</final-price>
+        <final-price>36888217</final-price>
       </discount>
     </price>
     <area>
@@ -13941,7 +13941,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401685?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -13966,10 +13966,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>32365828</value>
+      <value>32365818</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27510953</final-price>
+        <final-price>27510945</final-price>
       </discount>
     </price>
     <area>
@@ -14023,7 +14023,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401686?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14048,10 +14048,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>32119214</value>
+      <value>32119241</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27301332</final-price>
+        <final-price>27301355</final-price>
       </discount>
     </price>
     <area>
@@ -14105,7 +14105,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401761?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14130,10 +14130,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>32908493</value>
+      <value>32908466</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>27972219</final-price>
+        <final-price>27972196</final-price>
       </discount>
     </price>
     <area>
@@ -14187,7 +14187,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401643?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14212,10 +14212,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>43557591</value>
+      <value>43557548</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>37023952</final-price>
+        <final-price>37023916</final-price>
       </discount>
     </price>
     <area>
@@ -14269,7 +14269,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401696?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14294,10 +14294,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38993878</value>
+      <value>39383177</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>33144796</final-price>
+        <final-price>33475700</final-price>
       </discount>
     </price>
     <area>
@@ -14351,7 +14351,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401699?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14376,10 +14376,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>35408830</value>
+      <value>35408841</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30097506</final-price>
+        <final-price>30097515</final-price>
       </discount>
     </price>
     <area>
@@ -14433,7 +14433,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401700?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14458,10 +14458,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>33379907</value>
+      <value>33379940</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>28372921</final-price>
+        <final-price>28372949</final-price>
       </discount>
     </price>
     <area>
@@ -14515,7 +14515,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401703?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14540,10 +14540,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>39418128</value>
+      <value>39807427</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>33505408</final-price>
+        <final-price>33836313</final-price>
       </discount>
     </price>
     <area>
@@ -14597,7 +14597,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401706?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14622,10 +14622,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>35787180</value>
+      <value>35787191</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30419103</final-price>
+        <final-price>30419112</final-price>
       </discount>
     </price>
     <area>
@@ -14679,7 +14679,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401707?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14704,10 +14704,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>33749307</value>
+      <value>33749340</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>28686911</final-price>
+        <final-price>28686939</final-price>
       </discount>
     </price>
     <area>
@@ -14761,7 +14761,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401653?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14786,10 +14786,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>44158966</value>
+      <value>44158980</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>37535121</final-price>
+        <final-price>37535133</final-price>
       </discount>
     </price>
     <area>
@@ -14843,7 +14843,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401710?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14868,10 +14868,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>39513584</value>
+      <value>39912841</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>33586546</final-price>
+        <final-price>33925914</final-price>
       </discount>
     </price>
     <area>
@@ -14925,7 +14925,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401714?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -14950,10 +14950,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>33832422</value>
+      <value>33832433</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>28757559</final-price>
+        <final-price>28757568</final-price>
       </discount>
     </price>
     <area>
@@ -15007,7 +15007,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401720?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15032,10 +15032,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>37858646</value>
+      <value>37858680</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32179849</final-price>
+        <final-price>32179878</final-price>
       </discount>
     </price>
     <area>
@@ -15089,7 +15089,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401721?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15114,10 +15114,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>33915537</value>
+      <value>33915526</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>28828206</final-price>
+        <final-price>28828197</final-price>
       </discount>
     </price>
     <area>
@@ -15171,7 +15171,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401734?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15196,10 +15196,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38359960</value>
+      <value>38359971</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32605966</final-price>
+        <final-price>32605975</final-price>
       </discount>
     </price>
     <area>
@@ -15253,7 +15253,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401735?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15278,10 +15278,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>34783627</value>
+      <value>34783660</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>29566083</final-price>
+        <final-price>29566111</final-price>
       </discount>
     </price>
     <area>
@@ -15335,7 +15335,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401738?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15360,10 +15360,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>42059084</value>
+      <value>42478305</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>35750221</final-price>
+        <final-price>36106559</final-price>
       </discount>
     </price>
     <area>
@@ -15417,7 +15417,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401741?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15442,10 +15442,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>38785604</value>
+      <value>38785593</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>32967763</final-price>
+        <final-price>32967754</final-price>
       </discount>
     </price>
     <area>
@@ -15499,7 +15499,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401742?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15524,10 +15524,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>35199202</value>
+      <value>35199213</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>29919322</final-price>
+        <final-price>29919331</final-price>
       </discount>
     </price>
     <area>
@@ -15581,7 +15581,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401748?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15606,10 +15606,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>39201789</value>
+      <value>39201778</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>33321520</final-price>
+        <final-price>33321511</final-price>
       </discount>
     </price>
     <area>
@@ -15663,7 +15663,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401749?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15688,10 +15688,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>35605542</value>
+      <value>35605553</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30264711</final-price>
+        <final-price>30264720</final-price>
       </discount>
     </price>
     <area>
@@ -15745,7 +15745,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401763?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15770,10 +15770,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>36427457</value>
+      <value>36427446</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>30963338</final-price>
+        <final-price>30963329</final-price>
       </discount>
     </price>
     <area>
@@ -15827,7 +15827,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401777?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15852,10 +15852,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>23088623</value>
+      <value>23088613</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>19625330</final-price>
+        <final-price>19625321</final-price>
       </discount>
     </price>
     <area>
@@ -15909,7 +15909,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401781?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-22T12:27:40+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -15988,7 +15988,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401789?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-27T18:08:15+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16067,7 +16067,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401772?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16092,10 +16092,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29615355</value>
+      <value>29615364</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25173051</final-price>
+        <final-price>25173059</final-price>
       </discount>
     </price>
     <area>
@@ -16149,7 +16149,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401774?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16174,10 +16174,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28182153</value>
+      <value>28182177</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>23954830</final-price>
+        <final-price>23954850</final-price>
       </discount>
     </price>
     <area>
@@ -16231,7 +16231,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401776?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16256,10 +16256,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29926155</value>
+      <value>29926164</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25437231</final-price>
+        <final-price>25437239</final-price>
       </discount>
     </price>
     <area>
@@ -16313,7 +16313,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401778?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16338,10 +16338,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28452453</value>
+      <value>28452477</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24184585</final-price>
+        <final-price>24184605</final-price>
       </discount>
     </price>
     <area>
@@ -16395,7 +16395,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401780?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16420,10 +16420,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>29988315</value>
+      <value>29988324</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25490067</final-price>
+        <final-price>25490075</final-price>
       </discount>
     </price>
     <area>
@@ -16477,7 +16477,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401782?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-17T21:54:10+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16502,10 +16502,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28513271</value>
+      <value>28513279</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24236280</final-price>
+        <final-price>24236287</final-price>
       </discount>
     </price>
     <area>
@@ -16559,7 +16559,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401784?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16584,10 +16584,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>30058245</value>
+      <value>30058235</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25549508</final-price>
+        <final-price>25549500</final-price>
       </discount>
     </price>
     <area>
@@ -16641,7 +16641,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401786?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16666,10 +16666,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28574088</value>
+      <value>28574080</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24287975</final-price>
+        <final-price>24287968</final-price>
       </discount>
     </price>
     <area>
@@ -16723,7 +16723,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401788?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16748,10 +16748,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>30337965</value>
+      <value>30337955</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>25787270</final-price>
+        <final-price>25787262</final-price>
       </discount>
     </price>
     <area>
@@ -16805,7 +16805,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401790?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16830,10 +16830,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>28810601</value>
+      <value>28810609</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>24489011</final-price>
+        <final-price>24489017</final-price>
       </discount>
     </price>
     <area>
@@ -16887,7 +16887,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401775?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16912,10 +16912,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>40274803</value>
+      <value>40274842</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>34233582</final-price>
+        <final-price>34233615</final-price>
       </discount>
     </price>
     <area>
@@ -16969,7 +16969,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401779?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -16994,10 +16994,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>40718053</value>
+      <value>40718092</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>34610345</final-price>
+        <final-price>34610378</final-price>
       </discount>
     </price>
     <area>
@@ -17051,7 +17051,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401783?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -17076,10 +17076,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>40806703</value>
+      <value>40806742</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>34685697</final-price>
+        <final-price>34685730</final-price>
       </discount>
     </price>
     <area>
@@ -17133,7 +17133,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401787?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -17158,10 +17158,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>40906434</value>
+      <value>40906447</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>34770469</final-price>
+        <final-price>34770480</final-price>
       </discount>
     </price>
     <area>
@@ -17215,7 +17215,7 @@
     <category>квартира</category>
     <url>https://psk-info.ru/flats/401791?utm_source=nmarket&amp;utm_medium=realty_feed&amp;utm_campaign=galernaya-gavan</url>
     <creation-date>2026-10-15T15:55:30+03:00</creation-date>
-    <last-update-date>2026-12-11T05:20:10+03:00</last-update-date>
+    <last-update-date>2026-12-12T05:09:39+03:00</last-update-date>
     <location>
       <country>Россия</country>
       <locality-name>Санкт-Петербург</locality-name>
@@ -17240,10 +17240,10 @@
     </sales-agent>
     <deal-status>первичная продажа</deal-status>
     <price>
-      <value>41305359</value>
+      <value>41305372</value>
       <currency>RUB</currency>
       <discount>
-        <final-price>35109555</final-price>
+        <final-price>35109566</final-price>
       </discount>
     </price>
     <area>
