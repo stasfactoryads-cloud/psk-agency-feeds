@@ -12559,41 +12559,6 @@
       ]
     }
   },
-  "416020": {
-    "at": 1797779065.972585,
-    "d": {
-      "floor_ceiling_height": null,
-      "features": [
-        "Балконы"
-      ],
-      "projectutpslide_set": [
-        {
-          "title": "ПЕРВАЯ ЛИНИЯ ЗАКАЗНИКА",
-          "text": "<p>Новоорловский заказник &ndash; особо охраняемая природная территория</p>",
-          "url": null,
-          "order": 1
-        },
-        {
-          "title": "ПРЕСТИЖНЫЙ ПРИМОРСКИЙ",
-          "text": "<p>Район удобен во всех аспектах &ndash; от транспорта до достопримечательностей</p>",
-          "url": null,
-          "order": 2
-        },
-        {
-          "title": "ВИДОВЫЕ КВАРТИРЫ",
-          "text": "<p>Квартиры с террасами, патио и видами на заказник</p>",
-          "url": null,
-          "order": 3
-        },
-        {
-          "title": "ДВА ПАРКИНГА",
-          "text": "<p>Четырехярусные паркинги с лифтами на 288 машиномест</p>",
-          "url": null,
-          "order": 4
-        }
-      ]
-    }
-  },
   "416021": {
     "at": 1797779065.972585,
     "d": {
@@ -75897,65 +75862,6 @@
       ]
     }
   },
-  "425572": {
-    "at": 1797779441.496254,
-    "d": {
-      "floor_ceiling_height": null,
-      "features": [
-        "Балконы"
-      ],
-      "projectutpslide_set": [
-        {
-          "title": "Более 20 университетов",
-          "text": "<p>ВШЭ, Политехнический университет, Лесотехнический университет</p>",
-          "url": null,
-          "order": 1
-        },
-        {
-          "title": "Более 10 парков и скверов",
-          "text": "<p>Парк Лесотехнической академии, Полюстровский парк</p>",
-          "url": null,
-          "order": 2
-        },
-        {
-          "title": "Более 50 торговых центров",
-          "text": "<p>Европолис, Мебель сити, River House, Максидом</p>",
-          "url": null,
-          "order": 3
-        },
-        {
-          "title": "Более 20 спортивных и фитнес центров",
-          "text": "<p>Фитнес хаус, DDX Fitness</p>",
-          "url": null,
-          "order": 4
-        },
-        {
-          "title": "Более 10 видов транспорта",
-          "text": "<p>Метро, автобусы, трамваи, троллейбусы</p>",
-          "url": null,
-          "order": 5
-        },
-        {
-          "title": "Более 80 кафе и ресторанов",
-          "text": "<p>Баклажан, Лесопилка, Додо Пицца</p>",
-          "url": null,
-          "order": 6
-        },
-        {
-          "title": "Более 15 музеев и исторических зданий",
-          "text": "<p>Дача Бертлинга, особняк Котлова, Бывший завод Русский Рено</p>",
-          "url": null,
-          "order": 7
-        },
-        {
-          "title": "Более 50  медицинских центров",
-          "text": "<p>Педиатрическая медицинская академия, Helix</p>",
-          "url": null,
-          "order": 8
-        }
-      ]
-    }
-  },
   "425666": {
     "at": 1797779441.496254,
     "d": {
@@ -84655,35 +84561,6 @@
       ]
     }
   },
-  "395435": {
-    "at": 1797878290.7928646,
-    "d": {
-      "floor_ceiling_height": null,
-      "features": [
-        "Балконы"
-      ],
-      "projectutpslide_set": [
-        {
-          "title": "Все дома 5 этажей",
-          "text": "<p>Свободный вид на окружение, ощущение пространства и воздуха</p>",
-          "url": null,
-          "order": 1
-        },
-        {
-          "title": "Квартиры с патио",
-          "text": "<p>Огороженная собственная территория на первых этажах от 6 до 12 кв.м.</p>",
-          "url": null,
-          "order": 2
-        },
-        {
-          "title": "Плейхаб в центре квартала",
-          "text": "<p>Большая игровая плошадка с пространством для командных игр</p>",
-          "url": null,
-          "order": 3
-        }
-      ]
-    }
-  },
   "335043": {
     "at": 1797878290.7928646,
     "d": {
@@ -92226,7 +92103,7 @@
     }
   },
   "374675": {
-    "at": 1797314964.8615835,
+    "at": 1797957024.807048,
     "d": {
       "floor_ceiling_height": 3.0,
       "features": [],
@@ -92271,7 +92148,7 @@
     }
   },
   "398591": {
-    "at": 1797314968.2258878,
+    "at": 1797957031.1165009,
     "d": {
       "floor_ceiling_height": null,
       "features": [
@@ -92498,7 +92375,7 @@
     }
   },
   "415323": {
-    "at": 1797314961.1717734,
+    "at": 1797957020.9481375,
     "d": {
       "floor_ceiling_height": 3.03,
       "features": [
@@ -92533,7 +92410,7 @@
     }
   },
   "336442": {
-    "at": 1797314970.1935718,
+    "at": 1797957033.7295892,
     "d": {
       "floor_ceiling_height": 2.5,
       "features": [],
@@ -92642,6 +92519,1226 @@
           "text": "<p>Развязки на Шкиперском и наб. Макарова для доступа в любой район города</p>",
           "url": null,
           "order": 5
+        }
+      ]
+    }
+  },
+  "401663": {
+    "at": 1797957027.0813444,
+    "d": {
+      "floor_ceiling_height": 3.02,
+      "features": [
+        "Гардеробная"
+      ],
+      "projectutpslide_set": [
+        {
+          "title": "Галерная гавань",
+          "text": "<p>Рукотворный залив, построенный в 1721 году</p>",
+          "url": null,
+          "order": 1
+        },
+        {
+          "title": "Более 50 музеев",
+          "text": "<p>Эрарта, Кунсткамера, Зоологический, дворец Меншикова</p>",
+          "url": null,
+          "order": 2
+        },
+        {
+          "title": "2 моста с центром",
+          "text": "<p>Благовещенский и Дворцовый мосты соединяют остров с центром города</p>",
+          "url": null,
+          "order": 3
+        },
+        {
+          "title": "3 моста с Петроградкой",
+          "text": "<p>Тучков, Биржевой и Бетанкура соединяют остров с Петроградской стороной</p>",
+          "url": null,
+          "order": 4
+        },
+        {
+          "title": "2 выезда на ЗСД",
+          "text": "<p>Развязки на Шкиперском и наб. Макарова для доступа в любой район города</p>",
+          "url": null,
+          "order": 5
+        }
+      ]
+    }
+  },
+  "336270": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336271": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336277": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336280": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336325": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336341": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336464": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336465": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336466": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336467": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336468": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336469": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336527": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336528": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336529": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336530": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336531": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336532": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336533": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336695": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336717": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336720": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336721": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336722": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336723": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336724": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336726": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336728": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336730": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336731": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336733": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336734": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336748": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336749": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336750": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336751": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336752": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336755": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336758": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336759": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336760": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336776": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336777": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336778": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336779": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336823": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [
+        "Терраса",
+        "Балконы"
+      ],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336835": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [
+        "Терраса",
+        "Балконы"
+      ],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336836": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [
+        "Терраса",
+        "Балконы"
+      ],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336839": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336840": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336841": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336842": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336843": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336844": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336845": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336846": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336852": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336853": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336854": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336856": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336867": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336868": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336869": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336870": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336872": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336873": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336874": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336875": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336876": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336877": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336878": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336887": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336888": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336891": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336892": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336278": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336470": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
+        }
+      ]
+    }
+  },
+  "336725": {
+    "at": 1797957033.7295892,
+    "d": {
+      "floor_ceiling_height": 2.5,
+      "features": [],
+      "projectutpslide_set": [
+        {
+          "title": "Антикризисный актив",
+          "text": "<p>Апарт-отели доказали свою устойчивость в кризис</p>",
+          "url": "/psk-media/media/documents/file/AVENIR_YR_2024_6BsOyrV.pdf",
+          "order": 1
         }
       ]
     }
